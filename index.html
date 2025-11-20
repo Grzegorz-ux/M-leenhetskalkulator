@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <title>Måleenhetskalkulator – Bonusversjon</title>
+    
+    <!-- Linking external CSS file -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <h1>Måleenhetskalkulator</h1>
+
+    <div class="container">
+
+        <!-- User input field -->
+        <input type="number" id="valueInput" placeholder="Skriv inn en verdi">
+
+        <!-- Dropdown menu for conversion category -->
+        <select id="conversionType">
+            <option value="length">Lengde (cm ↔ m)</option>
+            <option value="weight">Vekt (kg ↔ g)</option>
+        </select>
+
+        <!-- Button that triggers conversion -->
+        <button id="convertBtn">Konverter</button>
+
+        <!-- Area where results are displayed -->
+        <div id="results"></div>
+
+    </div>
+
+    <!-- Linking JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
